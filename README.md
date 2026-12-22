@@ -100,6 +100,10 @@ Homepage images are stored in `public/images/`:
 - `anne-hero.jpg` — hero background
 - `anne-muratha.jpg` — biography portrait
 
+Portrait-derived favicon assets are stored as `app/icon.png`, `app/favicon.ico`,
+`public/favicon-16x16.png`, `public/favicon-32x32.png`, and
+`public/apple-touch-icon.png`.
+
 Keep original source images separate from optimized public assets. A duplicate portrait may also exist in `images/`; files in `public/` are the assets consumed by the Next.js site.
 
 ## Static preview

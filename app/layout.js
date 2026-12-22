@@ -8,6 +8,13 @@ export const metadata = {
   title: "Hon. Anne Wanjiku Mugo Muratha | Woman Representative, Kiambu",
   description:
     "Official campaign website for Hon. Anne Wanjiku Mugo Muratha, County Woman Representative for Kiambu and a champion for families, women and youth.",
+  icons: {
+    icon: [
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({ children }) {
