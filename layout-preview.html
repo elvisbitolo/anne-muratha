@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hon. Anne Wanjiku Mugo Muratha | Layout Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --plum:#3c1730; --plum-2:#56213f; --plum-deep:#270e20;
+      --gold:#c8a052; --gold-soft:#e9d7ad; --ink:#241b21;
+      --muted:#6b5e66; --bg:#faf7f5; --white:#ffffff; --line:#ece3e6;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1180px;margin:0 auto;padding:0 24px}
+    /* Header */
+    .topbar{background:#270e20;color:#e4d2dc;font-size:13px}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;padding:10px 24px;align-items:center;flex-wrap:wrap}
+    .topbar a:hover{color:#e9d7ad}
+    header{position:sticky;top:0;z-index:20;background:rgba(60,23,48,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+    .brand{display:flex;align-items:center;gap:14px;color:#fff}
+    .mark{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#9d7532);display:grid;place-items:center;color:#2b1424;font-weight:800;font-family:"Playfair Display",serif;font-size:19px;flex-shrink:0}
+    .brand .name{font-family:"Playfair Display",serif;font-size:23px;font-weight:700;line-height:1.1}
+    .brand .role{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:#e2cddd;margin-top:4px}
+    nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;color:#f2e8ef;font-size:14px;font-weight:500}
+    nav a:hover{color:var(--gold-soft)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:6px;font-weight:700;font-size:14px;border:1px solid transparent;transition:.2s}
+    .btn-gold{background:var(--gold);color:#2b1424}
+    .btn-gold:hover{background:#d8b66c}
+    .btn-outline{border-color:rgba(255,255,255,.35);color:#fff}
+    .btn-outline:hover{background:rgba(255,255,255,.08)}
+    /* Hero */
+    .hero{background:
+      linear-gradient(115deg, rgba(39,14,32,.92) 0%, rgba(39,14,32,.74) 48%, rgba(39,14,32,.42) 100%),
+      url('public/images/anne-hero.jpg') center 18%/cover no-repeat;
+      color:#fff;padding:86px 0 72px;position:relative;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold-soft);margin-bottom:18px}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}
+    h1{font-family:"Playfair Display",serif;font-size:56px;line-height:1.08;margin:0 0 20px;letter-spacing:-.6px;max-width:740px}
+    h1 .gold{color:#e9c67c}
+    .hero p.lead{font-size:18px;color:#eadde6;max-width:640px;margin:0 0 32px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+    .hero-stats{display:flex;gap:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18);max-width:620px;flex-wrap:wrap}
+    .stat strong{display:block;font-family:"Playfair Display",serif;font-size:30px;color:#f1d795;line-height:1.1;margin-bottom:6px}
+    .stat span{font-size:12px;letter-spacing:1.1px;text-transform:uppercase;color:#dac8d4;font-weight:600}
+    .hero-card{background:rgba(39,14,32,.45);border:1px solid rgba(255,255,255,.16);padding:28px;border-radius:12px;backdrop-filter:blur(6px)}
+    .hero-card .label{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold-soft);font-weight:700;margin-bottom:10px}
+    .hero-card h3{font-family:"Playfair Display",serif;font-size:28px;margin:0 0 12px;line-height:1.3}
+    .hero-card p{font-size:15px;margin:0 0 18px;color:#e2d2dd}
+    .hero-card .sig{font-style:italic;color:#e9d7ad;margin-bottom:18px}
+    .card-links{display:flex;gap:10px;flex-wrap:wrap}
+    .card-links .btn{padding:9px 13px;font-size:12px}
+    /* Sections */
+    section{padding:72px 0}
+    .kicker{color:#9a6f3d;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;display:inline-flex;align-items:center;gap:10px}
+    .kicker:before{content:"";width:26px;height:2px;background:var(--gold)}
+    h2{font-family:"Playfair Display",serif;font-size:40px;line-height:1.15;margin:0;color:var(--plum)}
+    .lead{color:var(--muted);max-width:660px;margin:12px 0 0;font-size:17px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:36px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:28px;box-shadow:0 6px 20px rgba(60,23,48,.04)}
+    .icon{width:48px;height:48px;border-radius:10px;background:#f7efe3;color:#9a6f3d;display:grid;place-items:center;font-family:"Playfair Display",serif;font-weight:700;margin-bottom:18px}
+    .card h3{margin:0 0 10px;font-size:20px;color:var(--plum)}
+    .card p{margin:0;color:var(--muted);font-size:15px}
+    /* About */
+    .about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+    .photo{min-height:480px;border-radius:12px;overflow:hidden;position:relative;box-shadow:0 16px 36px rgba(60,23,48,.14)}
+    .photo img{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:center 12%}
+    .badge{position:absolute;left:20px;bottom:20px;background:rgba(39,14,32,.84);color:#fff;padding:12px 16px;border-radius:6px;font-size:13px;font-weight:700}
+    .check{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:13px}
+    .check li{padding-left:30px;position:relative;color:#44353e;font-size:15.5px}
+    .check li:before{content:"✓";position:absolute;left:0;top:0;color:#9a6f3d;font-weight:800}
+    /* Priorities */
+    .priorities{background:var(--plum);color:#fff}
+    .priorities h2{color:#fff}
+    .priorities .lead{color:#e2cfdc}
+    .priorities .kicker{color:var(--gold-soft)}
+    .p-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:28px}
+    .p-card .num{font-family:"Playfair Display",serif;color:var(--gold);font-size:28px;margin-bottom:10px}
+    .p-card h3{margin:0 0 10px;font-size:20px;color:#fff}
+    .p-card p{margin:0;color:#e4d5e0;font-size:15px}
+    /* CTA */
+    .cta{padding:56px 0 80px}
+    .cta-box{background:linear-gradient(135deg,var(--plum),#6b2a50);color:#fff;border-radius:14px;padding:44px 48px;display:flex;justify-content:space-between;gap:28px;align-items:center}
+    .cta-box h2{color:#fff;font-size:34px;margin-bottom:10px}
+    .cta-box p{margin:0;color:#eadce6;max-width:640px}
+    /* Footer */
+    footer{background:#270e20;color:#d8c5d2;padding:56px 0 0}
+    .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+    footer h4{color:#fff;margin:0 0 16px;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+    footer li{font-size:14px;margin-bottom:10px}
+    footer a:hover{color:var(--gold-soft)}
+    .foot-brand .name{font-family:"Playfair Display",serif;font-size:26px;color:#fff;margin-bottom:10px}
+    .foot-bottom{display:flex;justify-content:space-between;gap:16px;padding:20px 0 28px;font-size:13px;color:#b39cae;flex-wrap:wrap}
+    .note{max-width:1180px;margin:16px auto 0;padding:0 24px;color:#8a5a00;font-size:13px}
+    @media (max-width:980px){.hero-grid,.about-grid,.grid-3,.grid-2,.foot-grid,.cta-box{grid-template-columns:1fr;display:grid}nav ul{display:none}h1{font-size:42px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>County Woman Representative for Kiambu &nbsp;|&nbsp; UDA &nbsp;|&nbsp; #MaitùNoWamùratha2027</span>
+      <span><a href="https://www.facebook.com/WaMuratha" target="_blank" rel="noopener">Facebook</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/annewamuratha_" target="_blank" rel="noopener">Instagram</a> &nbsp;|&nbsp; <a href="https://www.parliament.go.ke/the-national-assembly/hon-muratha-anne-wanjiku-mugo" target="_blank" rel="noopener">Parliament Profile</a></span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <div class="mark">AM</div>
+        <div>
+          <div class="name">Anne Wanjiku Muratha</div>
+          <span class="role">Mama County · Kiambu</span>
+        </div>
+      </a>
+      <nav><ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Track Record</a></li>
+        <li><a href="#priorities">Priorities</a></li>
+        <li><a href="#contact">Connect</a></li>
+      </ul></nav>
+      <a class="btn btn-gold" href="#contact">Join the Movement</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Serving the People of Kiambu</div>
+        <h1>Compassion in Action.<br><span class="gold">A Strong Voice</span> for Kiambu.</h1>
+        <p class="lead">Hon. Anne Wanjiku Mugo Muratha — elected County Woman Representative for Kiambu with 405,492 votes in 2022 — brings a lifetime of family counselling, community empowerment, and fearless public service to the National Assembly.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#priorities">Her Agenda</a>
+          <a class="btn btn-outline" href="#about">Her Story</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>405,492</strong><span>Votes in 2022</span></div>
+          <div class="stat"><strong>2022</strong><span>Woman Rep Since</span></div>
+          <div class="stat"><strong>30+</strong><span>Years of Service</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="label">A Message from Mama County</div>
+        <h3>"Every family deserves a voice, and every community deserves a champion."</h3>
+        <p>From the front office at Ufungamano House to radio and television family counselling, and now to Parliament — my mission has always been to stand with ordinary Kenyans.</p>
+        <div class="sig">— Hon. Anne Wanjiku Mugo Muratha</div>
+        <div class="card-links">
+          <a class="btn btn-gold" href="https://www.facebook.com/WaMuratha" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn btn-outline" href="https://www.instagram.com/annewamuratha_" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-outline" href="https://www.parliament.go.ke/the-national-assembly/hon-muratha-anne-wanjiku-mugo" target="_blank" rel="noopener">Parliament</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="photo">
+        <img src="public/images/anne-muratha.jpg" alt="Hon. Anne Wanjiku Mugo Muratha">
+        <div class="badge">Hon. Anne Wanjiku Mugo Muratha, MP</div>
+      </div>
+      <div>
+        <div class="kicker">About Mama County</div>
+        <h2>From Kabati to Parliament. A Life Built on Service.</h2>
+        <p class="lead">Born on 14 January 1971 in Kabati, Nakuru County, Anne Wanjiku Mugo Muratha rose from working as a receptionist at NCCK's Ufungamano House on a Sh4,000 salary to become a nationally known family counsellor, motivational speaker, and elected Woman Representative for Kiambu County.</p>
+        <ul class="check">
+          <li>County Woman Representative for Kiambu (UDA) since 16 August 2022</li>
+          <li>Radio &amp; TV family counsellor at Royal Media Services / Inooro FM (2015–2022)</li>
+          <li>Higher Diploma in Counselling, Kenya Institute of Professional Counselling; doctorate from Breakthrough University</li>
+          <li>Member: Defence, Intelligence &amp; Foreign Relations; National Cohesion &amp; Equal Opportunity; Committee on Selection</li>
+          <li>Champion for boy-child advocacy, family stability, women's empowerment and grassroots enterprise</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="container">
+      <div class="kicker">Track Record</div>
+      <h2>Service That Reaches Every Home</h2>
+      <p class="lead">A proven record in counselling, advocacy, and community uplift across Kiambu County.</p>
+      <div class="grid-3">
+        <div class="card"><div class="icon">FC</div><h3>Family &amp; Marriage Counselling</h3><p>Over a decade on radio and television at Royal Media Services, guiding families, marriages, and parenting across the country.</p></div>
+        <div class="card"><div class="icon">EM</div><h3>Grassroots Empowerment</h3><p>Empowering village groups with tents and mobilising capital to support business start-ups and grow existing enterprises.</p></div>
+        <div class="card"><div class="icon">PA</div><h3>Parliamentary Leadership</h3><p>Serving on the Defence, Intelligence &amp; Foreign Relations, National Cohesion &amp; Equal Opportunity, and Selection committees.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="priorities" class="priorities">
+    <div class="container">
+      <div class="kicker">The Agenda</div>
+      <h2>Priorities for Kiambu</h2>
+      <p class="lead">A people-first agenda rooted in family values, opportunity, and inclusive development for 2027 and beyond.</p>
+      <div class="grid-3">
+        <div class="p-card"><div class="num">01</div><h3>Families &amp; the Boy Child</h3><p>Strengthening family stability, parenting support, and mentorship for boys and young men.</p></div>
+        <div class="p-card"><div class="num">02</div><h3>Women &amp; Youth Enterprise</h3><p>Expanding capital access, skills, and market links for women's groups and young entrepreneurs.</p></div>
+        <div class="p-card"><div class="num">03</div><h3>Community &amp; Social Cohesion</h3><p>Promoting unity, equal opportunity, and grassroots development across every ward in Kiambu.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <div class="kicker" style="color:#e9d7ad">Join the Movement</div>
+          <h2>Together, We Uplift Kiambu.</h2>
+          <p>Follow Mama County, share the vision, and connect through the official channels below. #MaitùNoWamùratha2027</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-gold" href="https://www.facebook.com/WaMuratha" target="_blank" rel="noopener">Facebook</a>
+          <a class="btn btn-outline" href="https://www.instagram.com/annewamuratha_" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot-grid">
+      <div class="foot-brand">
+        <div class="name">Anne Wanjiku Muratha</div>
+        <p>County Woman Representative for Kiambu. Family counsellor, motivational speaker, and a dedicated servant of the people of Kiambu County.</p>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="#about">About</a></li><li><a href="#work">Track Record</a></li><li><a href="#priorities">Priorities</a></li><li><a href="#contact">Connect</a></li></ul></div>
+      <div><h4>Get Involved</h4><ul><li><a href="#contact">Volunteer</a></li><li><a href="#contact">Support the Campaign</a></li><li><a href="#contact">Events</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Official Links</h4><ul>
+        <li><a href="https://www.facebook.com/WaMuratha" target="_blank" rel="noopener">Facebook: Hon. Anne Muratha</a></li>
+        <li><a href="https://www.instagram.com/annewamuratha_" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://x.com/Wamuratha1" target="_blank" rel="noopener">X / Twitter</a></li>
+        <li><a href="https://www.parliament.go.ke/the-national-assembly/hon-muratha-anne-wanjiku-mugo" target="_blank" rel="noopener">Parliament Profile</a></li>
+        <li>wanjikumugom@gmail.com</li>
+      </ul></div>
+    </div>
+    <div class="container foot-bottom">
+      <span>© 2026 Hon. Anne Wanjiku Mugo Muratha. All rights reserved.</span>
+      <span>Mama County · Kiambu</span>
+    </div>
+  </footer>
+  <p class="note"><strong>Preview note:</strong> Static layout/style mockup using verified public details, for approval before building the full Next.js site.</p>
+</body>
+</html>
