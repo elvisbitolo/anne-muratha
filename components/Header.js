@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import styles from "./Header.module.css";
-import { facebookUrl, instagramUrl, parliamentUrl } from "@/lib/socialLinks";
 
 const navLinks = [
   { href: "#about", label: "About" },
@@ -23,11 +22,6 @@ export default function Header() {
           <span className={styles.topbarText}>
             County Woman Representative for Kiambu <span className={styles.divider}>|</span> UDA <span className={styles.divider}>|</span> #MaitùNoWamùratha2027
           </span>
-          <div className={styles.topLinks}>
-            <a href={facebookUrl} target="_blank" rel="noopener noreferrer">Facebook</a>
-            <a href={instagramUrl} target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href={parliamentUrl} target="_blank" rel="noopener noreferrer">Parliament</a>
-          </div>
         </div>
       </div>
       <div className={`container ${styles.nav}`}>
